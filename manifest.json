@@ -1,0 +1,15 @@
+{
+  "name": "DocFlip – Free Private File Converter",
+  "short_name": "DocFlip",
+  "description": "Convert Word, PDF, ePub, pictures, spreadsheets and zip files on your own device. Nothing is uploaded.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f4",
+  "theme_color": "#1f6f5c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
